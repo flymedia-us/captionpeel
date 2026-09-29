@@ -101,7 +101,7 @@ struct ResultsView: View {
     }
 }
 
-private struct CaptionCueRow: View {
+struct CaptionCueRow: View {
     @Binding var cue: CaptionCue
 
     var body: some View {
@@ -121,10 +121,10 @@ private struct CaptionCueRow: View {
                 }
             }
 
-            TextEditor(text: $cue.text)
+            TextField("Caption text", text: $cue.text, axis: .vertical)
                 .font(.body)
-                .scrollContentBackground(.hidden)
-                .frame(minHeight: 42, maxHeight: 72)
+                .textFieldStyle(.plain)
+                .lineLimit(2...)
                 .padding(6)
                 .background(.background.opacity(0.8), in: RoundedRectangle(cornerRadius: 6))
                 .overlay(RoundedRectangle(cornerRadius: 6).stroke(.separator.opacity(0.4)))

@@ -139,7 +139,7 @@ private struct ProcessingView: View {
         VStack(spacing: 22) {
             Text(model.fileName)
                 .font(.headline)
-            VideoWorkspaceView(allowsCropEditing: false)
+            VideoWorkspaceView(allowsCropEditing: false, showsMilliseconds: false)
                 .frame(maxWidth: .infinity, maxHeight: .infinity)
                 .opacity(0.72)
                 .allowsHitTesting(false)
@@ -153,7 +153,7 @@ private struct ProcessingView: View {
                         Text("Starting…")
                             .foregroundStyle(.secondary)
                     } else {
-                        Text(model.extractionProgress.fraction, format: .percent.precision(.fractionLength(1)))
+                        Text(model.extractionProgress.fraction, format: .percent.precision(.fractionLength(0)))
                             .monospacedDigit()
                             .foregroundStyle(.secondary)
                     }
@@ -164,7 +164,7 @@ private struct ProcessingView: View {
                     ProgressView(value: model.extractionProgress.fraction)
                 }
                 if model.extractionProgress.phase == .scanning {
-                    Text("Scanned \(Timecode.string(from: model.extractionProgress.currentTime, decimalSeparator: ".")) of \(Timecode.string(from: model.extractionProgress.duration, decimalSeparator: "."))")
+                    Text("Scanned \(Timecode.wholeSecondsString(from: model.extractionProgress.currentTime)) of \(Timecode.wholeSecondsString(from: model.extractionProgress.duration))")
                         .font(.caption)
                         .foregroundStyle(.secondary)
                         .frame(maxWidth: .infinity, alignment: .leading)

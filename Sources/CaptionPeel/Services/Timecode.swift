@@ -1,6 +1,14 @@
 import Foundation
 
 enum Timecode {
+    static func wholeSecondsString(from seconds: TimeInterval) -> String {
+        let totalSeconds = max(0, Int(seconds.rounded(.down)))
+        let hours = totalSeconds / 3_600
+        let minutes = (totalSeconds / 60) % 60
+        let secs = totalSeconds % 60
+        return String(format: "%02d:%02d:%02d", hours, minutes, secs)
+    }
+
     static func string(from seconds: TimeInterval, decimalSeparator: Character = ",") -> String {
         let milliseconds = max(0, Int((seconds * 1_000).rounded()))
         let hours = milliseconds / 3_600_000

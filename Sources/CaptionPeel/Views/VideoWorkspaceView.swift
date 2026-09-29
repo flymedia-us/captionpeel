@@ -4,6 +4,7 @@ import SwiftUI
 struct VideoWorkspaceView: View {
     @EnvironmentObject private var model: AppViewModel
     var allowsCropEditing: Bool
+    var showsMilliseconds = true
 
     var body: some View {
         VStack(spacing: 10) {
@@ -23,7 +24,7 @@ struct VideoWorkspaceView: View {
             }
             .aspectRatio(max(model.videoSize.width, 1) / max(model.videoSize.height, 1), contentMode: .fit)
 
-            PlaybackControls()
+            PlaybackControls(showsMilliseconds: showsMilliseconds)
         }
     }
 
@@ -44,6 +45,7 @@ struct VideoWorkspaceView: View {
 
 private struct PlaybackControls: View {
     @EnvironmentObject private var model: AppViewModel
+    var showsMilliseconds: Bool
 
     var body: some View {
         HStack(spacing: 12) {
@@ -65,7 +67,9 @@ private struct PlaybackControls: View {
                 in: 0...max(model.duration, 0.01)
             )
 
-            Text("\(Timecode.string(from: model.currentTime, decimalSeparator: ".")) / \(Timecode.string(from: model.duration, decimalSeparator: "."))")
+            Text(showsMilliseconds
+                 ? "\(Timecode.string(from: model.currentTime, decimalSeparator: ".")) / \(Timecode.string(from: model.duration, decimalSeparator: "."))"
+                 : "\(Timecode.wholeSecondsString(from: model.currentTime)) / \(Timecode.wholeSecondsString(from: model.duration))")
                 .font(.system(.caption, design: .monospaced))
                 .foregroundStyle(.secondary)
                 .fixedSize()

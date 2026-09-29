@@ -1,3 +1,5 @@
+import AppKit
+import SwiftUI
 import XCTest
 @testable import CaptionPeel
 
@@ -14,6 +16,24 @@ final class CaptionPeelTests: XCTestCase {
     func testSRTTimecodeFormattingRoundsToMilliseconds() {
         XCTAssertEqual(Timecode.string(from: 3_661.2346), "01:01:01,235")
         XCTAssertEqual(Timecode.string(from: -1), "00:00:00,000")
+    }
+
+    func testWholeSecondTimecodeOmitsFractionalProgress() {
+        XCTAssertEqual(Timecode.wholeSecondsString(from: 3_661.999), "01:01:01")
+        XCTAssertEqual(Timecode.wholeSecondsString(from: -1), "00:00:00")
+    }
+
+    @MainActor
+    func testCaptionRowGrowsToFitMultipleLines() {
+        func height(for text: String) -> CGFloat {
+            let cue = CaptionCue(start: 0, end: 2, text: text, confidence: 0.9)
+            let view = NSHostingView(rootView: CaptionCueRow(cue: .constant(cue)).frame(width: 400))
+            return view.fittingSize.height
+        }
+
+        let shortHeight = height(for: "One line")
+        let longHeight = height(for: Array(repeating: "A longer caption line", count: 8).joined(separator: "\n"))
+        XCTAssertGreaterThan(longHeight, shortHeight + 60)
     }
 
     func testTimecodeParsingAcceptsSRTAndEditorSeparators() {
