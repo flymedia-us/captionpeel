@@ -1,17 +1,20 @@
 # CaptionPeel — en-US product-page metadata
 
-Copy these values into the macOS version in App Store Connect.
+Copy these values into the first macOS version in App Store Connect. The text is
+the public product-page copy; do not put private reviewer contact information,
+the internal SKU, certificates, or App Store Connect credentials in this file.
 
 - Name: `CaptionPeel`
 - Subtitle: `Turn captions into SRT`
-- Category: `Utilities`
+- Primary category: `Utilities`; secondary category: none
 - Bundle ID: `com.FlyMedia.CaptionPeel`
 - Version: `1.0.0`
-- Build: `1` (increase this before every new upload)
+- Build: `1` — increase before every replacement upload
 - Copyright: `© 2026 Fly Media LLC`
 - Marketing URL: `https://apps.flymedia.us/captionpeel/`
 - Support URL: `https://apps.flymedia.us/captionpeel/support/`
 - Privacy Policy URL: `https://apps.flymedia.us/captionpeel/privacy/`
+- License agreement: Apple Standard EULA (do not add a custom EULA)
 
 ## Promotional text
 
@@ -38,10 +41,22 @@ CaptionPeel extracts text that is already visible in video. It does not transcri
 
 ## Keywords
 
-`subtitles,captions,SRT,OCR,video,subtitle extractor,local,offline`
+`subtitles,captions,SRT,OCR,video,subtitle extractor,caption OCR,offline`
 
-## What remains to be chosen in App Store Connect
+## 1.0.0 release notes
 
-- SKU: choose a stable internal identifier, for example `captionpeel-macos-001`.
-- Price and availability: choose the paid price tier and countries or regions.
-- App name availability: confirm that `CaptionPeel` is available in App Store Connect before creating the record.
+First release of CaptionPeel: extract burned-in video captions, review and edit timed cues, and export standard UTF-8 SRT files — entirely on your Mac.
+
+## Store settings decided for launch
+
+- Price: US $3.99, one-time purchase; no In-App Purchases and no subscription.
+- Availability: public distribution in all storefronts where Fly Media can legally sell. Let Apple generate comparable local prices from the United States base price.
+- Apple Business Manager / Apple School Manager: available at the standard price. Do not enable the 50% educational bulk-purchase discount at launch; revisit after establishing demand.
+- Pre-order: do not use. Release manually after approval so the product page and direct-download release can be published together.
+
+## Account-bound fields to fill privately
+
+- SKU: `captionpeel-macos-001` is the recommended stable internal identifier.
+- App Review contact: a Fly Media name, monitored email address, and telephone number.
+- EU Digital Services Act trader status and contact details: answer for Fly Media LLC based on its legal status.
+- Content rights, advertising declaration, age-rating questionnaire, and territory-specific compliance: answer from the final shipped build and Fly Media’s distribution plan.

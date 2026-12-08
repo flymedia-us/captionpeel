@@ -16,8 +16,6 @@ targets:
         buildPhase: resources
       - path: CaptionPeel/PrivacyInfo.xcprivacy
         buildPhase: resources
-      - path: LICENSE
-        buildPhase: resources
     settings:
       base:
         PRODUCT_BUNDLE_IDENTIFIER: com.FlyMedia.CaptionPeel

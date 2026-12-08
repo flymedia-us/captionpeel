@@ -17,7 +17,6 @@
 		48B630968034B1384E2C311B /* SRTExporter.swift in Sources */ = {isa = PBXBuildFile; fileRef = C51204A4D8EFABAD69606ECF /* SRTExporter.swift */; };
 		5879E28D67C64847A719AB9A /* AppViewModel.swift in Sources */ = {isa = PBXBuildFile; fileRef = 260EAC13841DD8CD6101D8DA /* AppViewModel.swift */; };
 		5A415956CE1436265629832E /* CropSelectionOverlay.swift in Sources */ = {isa = PBXBuildFile; fileRef = F145B00BE363EE4802B399CD /* CropSelectionOverlay.swift */; };
-		61B75B40780CB7F8E390FB9F /* LICENSE in Resources */ = {isa = PBXBuildFile; fileRef = 9DAACEAF9600BACDDAC9A875 /* LICENSE */; };
 		68A35942A44BCCC814B751B6 /* TextSimilarity.swift in Sources */ = {isa = PBXBuildFile; fileRef = 1907AB687CFEDF43B0CAB2BC /* TextSimilarity.swift */; };
 		696636B1CA2C467C60A88D8E /* CaptionCue.swift in Sources */ = {isa = PBXBuildFile; fileRef = 47CAF2DA26543BEC42C5F310 /* CaptionCue.swift */; };
 		7C60ACD1457EC1BC04E2847C /* ResultsView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 49F35F9C68AC263342001E67 /* ResultsView.swift */; };
@@ -54,7 +53,6 @@
 		5342B7177B35CA917381AD59 /* CaptionPeel.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = CaptionPeel.app; sourceTree = BUILT_PRODUCTS_DIR; };
 		8856E98B89B133404AC4BED9 /* PlayerSurface.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PlayerSurface.swift; sourceTree = "<group>"; };
 		938BE424FBFB76656AFC63A0 /* RootView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = RootView.swift; sourceTree = "<group>"; };
-		9DAACEAF9600BACDDAC9A875 /* LICENSE */ = {isa = PBXFileReference; path = LICENSE; sourceTree = "<group>"; };
 		C51204A4D8EFABAD69606ECF /* SRTExporter.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SRTExporter.swift; sourceTree = "<group>"; };
 		C7B82D7BB9A7EEAF007F0A36 /* CaptionPeelTests.xctest */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = CaptionPeelTests.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
 		CB1F0DEA5E8C98B1D8E83EB1 /* PrivacyInfo.xcprivacy */ = {isa = PBXFileReference; path = PrivacyInfo.xcprivacy; sourceTree = "<group>"; };
@@ -101,7 +99,6 @@
 		5D3AFC579D9E5D9DC59092E5 = {
 			isa = PBXGroup;
 			children = (
-				9DAACEAF9600BACDDAC9A875 /* LICENSE */,
 				C0273F44BC9A1E6CAF7F5A2D /* CaptionPeel */,
 				02628C440285F58BB858BAC2 /* Icon */,
 				8F3DCC5CF84F45866F34ECB3 /* Sources */,
@@ -262,7 +259,6 @@
 			files = (
 				1C7578251E50FBF1560857AC /* Assets.xcassets in Resources */,
 				385DE5FFB41D967940266683 /* Caption Peel Icon.icon in Resources */,
-				61B75B40780CB7F8E390FB9F /* LICENSE in Resources */,
 				FABAE2F887BDA66CC36164E6 /* PrivacyInfo.xcprivacy in Resources */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
@@ -364,7 +360,7 @@
 				ENABLE_HARDENED_RUNTIME = YES;
 				GENERATE_INFOPLIST_FILE = YES;
 				INFOPLIST_KEY_CFBundleDisplayName = CaptionPeel;
-				INFOPLIST_KEY_CFBundleDocumentTypes = "[[\"CFBundleTypeName\": \"Video\", \"CFBundleTypeRole\": \"Viewer\", \"LSHandlerRank\": \"Alternate\", \"LSItemContentTypes\": [\"public.movie\", \"public.mpeg-4\", \"com.apple.quicktime-movie\"]]]";
+				INFOPLIST_KEY_CFBundleDocumentTypes = "[[\"CFBundleTypeName\": \"Video\", \"LSItemContentTypes\": [\"public.movie\", \"public.mpeg-4\", \"com.apple.quicktime-movie\"], \"LSHandlerRank\": \"Alternate\", \"CFBundleTypeRole\": \"Viewer\"]]";
 				INFOPLIST_KEY_ITSAppUsesNonExemptEncryption = NO;
 				INFOPLIST_KEY_LSApplicationCategoryType = "public.app-category.utilities";
 				INFOPLIST_KEY_NSHumanReadableCopyright = "© 2026 Fly Media LLC";
@@ -395,7 +391,7 @@
 				ENABLE_HARDENED_RUNTIME = YES;
 				GENERATE_INFOPLIST_FILE = YES;
 				INFOPLIST_KEY_CFBundleDisplayName = CaptionPeel;
-				INFOPLIST_KEY_CFBundleDocumentTypes = "[[\"CFBundleTypeName\": \"Video\", \"CFBundleTypeRole\": \"Viewer\", \"LSHandlerRank\": \"Alternate\", \"LSItemContentTypes\": [\"public.movie\", \"public.mpeg-4\", \"com.apple.quicktime-movie\"]]]";
+				INFOPLIST_KEY_CFBundleDocumentTypes = "[[\"CFBundleTypeName\": \"Video\", \"LSItemContentTypes\": [\"public.movie\", \"public.mpeg-4\", \"com.apple.quicktime-movie\"], \"LSHandlerRank\": \"Alternate\", \"CFBundleTypeRole\": \"Viewer\"]]";
 				INFOPLIST_KEY_ITSAppUsesNonExemptEncryption = NO;
 				INFOPLIST_KEY_LSApplicationCategoryType = "public.app-category.utilities";
 				INFOPLIST_KEY_NSHumanReadableCopyright = "© 2026 Fly Media LLC";

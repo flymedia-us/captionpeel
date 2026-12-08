@@ -92,4 +92,4 @@ jobs:
 
             This build does not auto-update. Mac App Store purchases update through the store.
 
-            Source and license: GPLv3. The license text is also inside the app bundle at `CaptionPeel.app/Contents/Resources/LICENSE`.
+            Source and license: GPLv3. The DMG includes the GPLv3 text, and the complete source is available on GitHub.

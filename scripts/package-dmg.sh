@@ -29,6 +29,7 @@ trap cleanup EXIT
 
 mkdir -p "$STAGE/source"
 cp -R "$APP_SRC" "$STAGE/source/CaptionPeel.app"
+cp "$ROOT/LICENSE" "$STAGE/source/LICENSE"
 
 echo "==> Installing dmgbuild in an ephemeral environment"
 python3 -m venv "$STAGE/venv"
@@ -39,6 +40,7 @@ rm -f "$DMG_OUT"
 "$STAGE/venv/bin/dmgbuild" \
   -s "$SETTINGS" \
   -D "app=$STAGE/source/CaptionPeel.app" \
+  -D "license_file=$STAGE/source/LICENSE" \
   -D "background=$BACKGROUND" \
   "CaptionPeel" \
   "$DMG_OUT"

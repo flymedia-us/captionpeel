@@ -97,4 +97,4 @@ Copyright © 2026 Fly Media LLC.
 
 CaptionPeel is free software under the [GNU General Public License v3](LICENSE) or later.
 
-Fly Media LLC is the sole copyright holder and may also distribute CaptionPeel through the Mac App Store under Apple's standard terms. Contributions must be licensed to Fly Media LLC under terms that permit App Store redistribution; see [`CONTRIBUTING.md`](CONTRIBUTING.md).
+Fly Media LLC is the sole copyright holder and distributes the GitHub source and direct-download edition under GPLv3. It also distributes a separately licensed, paid Mac App Store edition under Apple's standard terms; the editions have the same core functionality. Contributions must be licensed to Fly Media LLC under terms that permit App Store redistribution; see [`CONTRIBUTING.md`](CONTRIBUTING.md).
